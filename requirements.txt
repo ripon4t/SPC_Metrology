@@ -1,0 +1,5 @@
+numpy
+pandas
+matplotlib
+# only needed to open SPC.ipynb
+jupyter
