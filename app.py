@@ -15,7 +15,9 @@ import statistics
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-CSV = HERE / "blazed_grating_etch_data.csv"
+CSV = HERE / "data" / "blazed_grating_etch_data.csv"
+if not CSV.exists():
+    CSV = HERE / "blazed_grating_etch_data.csv"
 
 SPECS = {
     "etch_depth_nm": (220.0, 205.0, 235.0, "nm"),
